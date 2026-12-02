@@ -72,6 +72,7 @@ Please see [CONTRIBUTING](https://github.com/DhanushNehru/Ultimate-Cybersecurity
 - [TryHackMe](https://tryhackme.com/)
 - [Udacity](https://www.udacity.com/)
 - [Udemy](https://www.udemy.com/)
+- [SOC Home Lab](https://szzxli.github.io/soc-home-lab/web/?ref=gh-dhanushnehru)
 
 
 ## Famous Cybersecurity Publications
