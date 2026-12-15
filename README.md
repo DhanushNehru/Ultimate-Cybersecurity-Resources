@@ -114,6 +114,7 @@ Please see [CONTRIBUTING](https://github.com/DhanushNehru/Ultimate-Cybersecurity
 - [WHOIS](https://www.whois.com/) – Domain registration and ownership lookup.
 - [Wireshark](https://www.wireshark.org/) – A network protocol analyzer for capturing and inspecting traffic in real time.
 - [Glarion](https://glarion.app/) – Free public checks for website certificates, security headers and public configuration; full scans are paid and require domain verification.
+- [12happy SSL Checker](https://www.12hpy.com/tools/ssl-checker) – Free check of a site's TLS certificate: valid or not, expiry date and days left, plus whether the site answers from New York, Amsterdam and Tel Aviv; no sign-up.
 
 ### 🔎 Vulnerability Analysis  
 - [OWASP ZAP](https://www.zaproxy.org/) – A security scanner for finding vulnerabilities in web applications.  
