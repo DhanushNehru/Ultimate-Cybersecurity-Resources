@@ -114,6 +114,7 @@ Please see [CONTRIBUTING](https://github.com/DhanushNehru/Ultimate-Cybersecurity
 - [WHOIS](https://www.whois.com/) – Domain registration and ownership lookup.
 - [Wireshark](https://www.wireshark.org/) – A network protocol analyzer for capturing and inspecting traffic in real time.
 - [Glarion](https://glarion.app/) – Free public checks for website certificates, security headers and public configuration; full scans are paid and require domain verification.
+- [NetAPI](https://netapi.com/datasets-all-domains/) – Daily datasets of all registered domains in 1,400+ TLDs with nameservers, IP, registrar and WHOIS dates, plus daily lists of the domains registered and deleted in the last 24 hours.
 
 ### 🔎 Vulnerability Analysis  
 - [OWASP ZAP](https://www.zaproxy.org/) – A security scanner for finding vulnerabilities in web applications.  
