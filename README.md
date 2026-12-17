@@ -131,6 +131,7 @@ Please see [CONTRIBUTING](https://github.com/DhanushNehru/Ultimate-Cybersecurity
 
 ### 🌐 Threat Intelligence & Monitoring  
 - [ICHI — Internet Cyber Health Index](https://ichi.global) – Free, source-transparent daily barometer of internet cyber health; aggregates threat alerts, CVEs, and telemetry from 20+ public sources (CISA KEV, Shodan, Censys, abuse.ch) for an outside-in directional view of global cyber conditions.
+- [VantaPrism Cybercrime Intelligence](https://vantaprism.io/threat-report) – Free infostealer exposure search for email addresses, usernames, domains and IPs, with no account needed; also available as a free API.
 
 ----
 
