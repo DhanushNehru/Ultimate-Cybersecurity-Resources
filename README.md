@@ -89,6 +89,7 @@ Please see [CONTRIBUTING](https://github.com/DhanushNehru/Ultimate-Cybersecurity
 
 
 ## YouTube Channels
+- [CSN CyberSecurity News](https://www.youtube.com/@CyberSecurityNewsNetwork/live)
 - [Cybersecurity and IT Essentials](https://www.youtube.com/c/CybersecurityandITEssentials)
 - [Cybrary](https://www.youtube.com/c/Cybrary)
 - [HackerSploit](https://www.youtube.com/c/HackerSploit)
