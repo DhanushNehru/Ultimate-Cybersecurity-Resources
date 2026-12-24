@@ -133,6 +133,7 @@ Please see [CONTRIBUTING](https://github.com/DhanushNehru/Ultimate-Cybersecurity
 
 ### 🌐 Threat Intelligence & Monitoring  
 - [ICHI — Internet Cyber Health Index](https://ichi.global) – Free, source-transparent daily barometer of internet cyber health; aggregates threat alerts, CVEs, and telemetry from 20+ public sources (CISA KEV, Shodan, Censys, abuse.ch) for an outside-in directional view of global cyber conditions.
+- [Phishing Email Checker](https://secure-os.org/phishing-email-checker/) – Free browser-side heuristic checker: paste a suspicious email with its headers to flag sender mismatch, look-alike link domains, urgency wording and SPF/DKIM/DMARC failures. Nothing is stored or sent.
 
 ----
 
