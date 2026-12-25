@@ -89,6 +89,7 @@ Please see [CONTRIBUTING](https://github.com/DhanushNehru/Ultimate-Cybersecurity
 
 
 ## YouTube Channels
+- [CSN CyberSecurity News](https://www.youtube.com/@CyberSecurityNewsNetwork/live)
 - [Cybersecurity and IT Essentials](https://www.youtube.com/c/CybersecurityandITEssentials)
 - [Cybrary](https://www.youtube.com/c/Cybrary)
 - [HackerSploit](https://www.youtube.com/c/HackerSploit)
@@ -114,6 +115,7 @@ Please see [CONTRIBUTING](https://github.com/DhanushNehru/Ultimate-Cybersecurity
 - [WHOIS](https://www.whois.com/) – Domain registration and ownership lookup.
 - [Wireshark](https://www.wireshark.org/) – A network protocol analyzer for capturing and inspecting traffic in real time.
 - [Glarion](https://glarion.app/) – Free public checks for website certificates, security headers and public configuration; full scans are paid and require domain verification.
+- [NetAPI](https://netapi.com/datasets-all-domains/) – Daily datasets of all registered domains in 1,400+ TLDs with nameservers, IP, registrar and WHOIS dates, plus daily lists of the domains registered and deleted in the last 24 hours.
 - [12happy SSL Checker](https://www.12hpy.com/tools/ssl-checker) – Free check of a site's TLS certificate: valid or not, expiry date and days left, plus whether the site answers from New York, Amsterdam and Tel Aviv; no sign-up.
 
 ### 🔎 Vulnerability Analysis  
@@ -132,6 +134,7 @@ Please see [CONTRIBUTING](https://github.com/DhanushNehru/Ultimate-Cybersecurity
 
 ### 🌐 Threat Intelligence & Monitoring  
 - [ICHI — Internet Cyber Health Index](https://ichi.global) – Free, source-transparent daily barometer of internet cyber health; aggregates threat alerts, CVEs, and telemetry from 20+ public sources (CISA KEV, Shodan, Censys, abuse.ch) for an outside-in directional view of global cyber conditions.
+- [Phishing Email Checker](https://secure-os.org/phishing-email-checker/) – Free browser-side heuristic checker: paste a suspicious email with its headers to flag sender mismatch, look-alike link domains, urgency wording and SPF/DKIM/DMARC failures. Nothing is stored or sent.
 
 ----
 
