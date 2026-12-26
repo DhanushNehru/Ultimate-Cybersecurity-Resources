@@ -131,6 +131,7 @@ Please see [CONTRIBUTING](https://github.com/DhanushNehru/Ultimate-Cybersecurity
 
 ### 🤖 AI & LLM Security  
 - [agentcheck](https://github.com/DhanushNehru/agentcheck) – A zero-dependency CLI + GitHub Action that scans AI coding-agent config files (CLAUDE.md, AGENTS.md, .cursor/rules, MCP configs) for hidden prompt-injection attacks.
+- [AI SlopSquat & MCP Config Guard](https://github.com/xiaomo945/ai-slopsquat-mcp-guard) - Open-source IDE extension and GitHub Action (@v1, SARIF 2.1.0) that scans package.json, requirements.txt, and MCP config files locally for AI-hallucinated slopsquatting packages, unpinned npx commands, and hardcoded secrets.
 
 ### 🌐 Threat Intelligence & Monitoring  
 - [ICHI — Internet Cyber Health Index](https://ichi.global) – Free, source-transparent daily barometer of internet cyber health; aggregates threat alerts, CVEs, and telemetry from 20+ public sources (CISA KEV, Shodan, Censys, abuse.ch) for an outside-in directional view of global cyber conditions.
