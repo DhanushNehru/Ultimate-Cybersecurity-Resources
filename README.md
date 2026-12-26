@@ -117,6 +117,7 @@ Please see [CONTRIBUTING](https://github.com/DhanushNehru/Ultimate-Cybersecurity
 - [Glarion](https://glarion.app/) – Free public checks for website certificates, security headers and public configuration; full scans are paid and require domain verification.
 - [NetAPI](https://netapi.com/datasets-all-domains/) – Daily datasets of all registered domains in 1,400+ TLDs with nameservers, IP, registrar and WHOIS dates, plus daily lists of the domains registered and deleted in the last 24 hours.
 - [12happy SSL Checker](https://www.12hpy.com/tools/ssl-checker) – Free check of a site's TLS certificate: valid or not, expiry date and days left, plus whether the site answers from New York, Amsterdam and Tel Aviv; no sign-up.
+- [Upwatchly SSL Checker](https://upwatchly.com/tools/ssl-checker/) – Check the TLS certificate a website serves and when it expires.
 
 ### 🔎 Vulnerability Analysis  
 - [OWASP ZAP](https://www.zaproxy.org/) – A security scanner for finding vulnerabilities in web applications.  
