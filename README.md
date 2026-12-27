@@ -138,6 +138,7 @@ Please see [CONTRIBUTING](https://github.com/DhanushNehru/Ultimate-Cybersecurity
 - [ICHI — Internet Cyber Health Index](https://ichi.global) – Free, source-transparent daily barometer of internet cyber health; aggregates threat alerts, CVEs, and telemetry from 20+ public sources (CISA KEV, Shodan, Censys, abuse.ch) for an outside-in directional view of global cyber conditions.
 - [Phishing Email Checker](https://secure-os.org/phishing-email-checker/) – Free browser-side heuristic checker: paste a suspicious email with its headers to flag sender mismatch, look-alike link domains, urgency wording and SPF/DKIM/DMARC failures. Nothing is stored or sent.
 - [VantaPrism Cybercrime Intelligence](https://vantaprism.io/threat-report) – Free infostealer exposure search for email addresses, usernames, domains and IPs, with no account needed; also available as a free API.
+- [Vetter](https://vetter.sh/) – Free hourly IP blocklists of addresses caught attacking the publisher's infrastructure and decoy sensors, with a per-IP lookup and no account needed.
 
 ----
 
